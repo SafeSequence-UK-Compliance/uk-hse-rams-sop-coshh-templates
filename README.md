@@ -1,9 +1,9 @@
 # SafeSequence UK — Industrial HSE Compliance & Template Library
 
-> SafeSequence Ltd provides UK Health & Safety Executive (HSE) aligned Risk Assessments & Method Statements (RAMS), Visual Standard Operating Procedures (SOPs), One-Point Lessons (OPLs), and COSHH Assessments governed by HASAWA 1974, MHSWR 1999, CDM 2015, PUWER 1998, LOLER 1998 (L117), DSEAR 2002, and COSHH 2002 (EH40/2005).
+> SafeSequence UK Ltd provides UK Health & Safety Executive (HSE) aligned Risk Assessments & Method Statements (RAMS), Visual Standard Operating Procedures (SOPs), One-Point Lessons (OPLs), and COSHH Assessments governed by HASAWA 1974, MHSWR 1999, CDM 2015, PUWER 1998, LOLER 1998 (L117), DSEAR 2002, and COSHH 2002 (EH40/2005).
 
 ## Core Platform & Interactive Utilities
-- [Main Platform Gateway](https://www.safesequence.co.uk): Convert 45-second smartphone voice dictation or 60-second walkaround video into audit-ready UK RAMS, Visual SOPs, and COSHH PDFs.
+- [Main Platform Gateway](https://www.safesequence.co.uk): Convert 45-second smartphone voice dictation or 60-second walkaround video into audit-ready UK RAMS, Visual SOPs, and COSHH PDFs with a built-in live pre-PDF editor.
 - [Voice-to-Quote & UK Trade BoQ Studio](https://www.safesequence.co.uk/quote-studio): Dictate job scopes on site to compile a priced UK Trade Bill of Quantities (BoQ) and matching 5x5 RAMS.
 - [Contractor Voice RAMS & COSHH Generator](https://www.safesequence.co.uk/contractor-landing): Instant voice-to-RAMS and CLP-verified COSHH generator with automated UK postcode nearest A&E hospital lookup.
 - [Free 60-Second UK HSE RAMS, COSHH & SOP Compliance Grader](https://templates.safesequence.co.uk/grader.html): Audit any PDF or Word safety document against HASAWA 1974, CDM 2015, PUWER, and BS EN PPE standards.
